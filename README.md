@@ -1,36 +1,59 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 똑똑하게 질문하는 법
 
-## Getting Started
+> Eric Steven Raymond의 "[How To Ask Questions The Smart Way](http://catb.org/~esr/faqs/smart-questions.html)" 한국어 번역
 
-First, run the development server:
+[![Deploy to GitHub Pages](https://github.com/Kamilake/smart-questions-ko/actions/workflows/deploy.yml/badge.svg)](https://github.com/Kamilake/smart-questions-ko/actions/workflows/deploy.yml)
+
+**[👉 웹사이트 바로가기](https://kamilake.github.io/smart-questions-ko/)**
+
+ 커뮤니티에서 효과적으로 질문하는 방법을 안내하는 고전적인 문서의 한국어 번역입니다. 단순한 번역을 넘어, 읽기 편하고 아름다운 반응형 웹사이트로 재구성했습니다.
+
+## ✨ 특징
+
+- 📱 **반응형 디자인** — 모바일, 태블릿, 데스크톱 모두 지원
+- 🌙 **다크/라이트 모드** — 시스템 설정 감지 + 수동 전환
+- 📑 **인터랙티브 목차** — 데스크톱 사이드바 + 모바일 슬라이드인
+- 📊 **읽기 진행률** — 상단 프로그레스 바
+- 🎨 **시각적 구분** — 좋은/나쁜 예시 비교 카드, Q&A 블록, 팁/주의 박스
+- 🔗 **섹션 앵커 링크** — 특정 섹션 직접 공유 가능
+- 🇰🇷 **Pretendard 폰트** — 한국어에 최적화된 타이포그래피
+
+## 🛠 기술 스택
+
+- [Next.js](https://nextjs.org/) 16 (App Router, Static Export)
+- [TailwindCSS](https://tailwindcss.com/) 4
+- [TypeScript](https://www.typescriptlang.org/)
+- [Pretendard](https://github.com/orioncactus/pretendard) 웹폰트
+
+## 🚀 로컬 개발
 
 ```bash
+git clone https://github.com/Kamilake/smart-questions-ko.git
+cd smart-questions-ko
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+`http://localhost:3000`에서 확인할 수 있습니다.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📄 라이선스
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### 코드
 
-## Learn More
+ 프로젝트의 소스 코드(컴포넌트, 스타일, 설정 등)는 [MIT 라이선스](LICENSE)로 제공됩니다.
 
-To learn more about Next.js, take a look at the following resources:
+### 번역 콘텐츠
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+-----어 번역 콘텐츠(`src/data/`)는 Eric Steven Raymond와 Rick Moen의 "[How To Ask Questions The Smart Way](http://catb.org/~esr/faqs/smart-questions.html)"를 번역한 것입니다.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+ [복사 정책](http://www.catb.org/~esr/copying.html)에 따라:
+- 원본 문서에 대한 링크를 눈에 잘 띄는 곳에 포함해야 합니다
+- 번역에 타임스탬프를 명시해야 합니다
 
-## Deploy on Vercel
+콘텐츠의 저작권은 원저작자에게 있습니다.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 🙏 크레딧
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **원문**: Eric Steven Raymond, Rick Moen — *How To Ask Questions The Smart Way*
+- **한국어 번역 및 웹사이트**: [Kamilake](https://github.com/Kamilake)
+- **번역 시점**: 2026년 4월
