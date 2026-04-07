@@ -1,26 +1,109 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg: #ffffff;
+  --fg: #171717;
+  --primary: #2563eb;
+  --primary-dark: #3b82f6;
+  --surface: #f8fafc;
+  --border-c: #e2e8f0;
+  --muted-c: #64748b;
+  --success-c: #16a34a;
+  --success-bg: #f0fdf4;
+  --success-border: #bbf7d0;
+  --danger-c: #dc2626;
+  --danger-bg: #fef2f2;
+  --danger-border: #fecaca;
+  --warning-bg: #fffbeb;
+  --warning-border: #fde68a;
+  --warning-text: #92400e;
+  --tip-bg: #eff6ff;
+  --tip-border: #bfdbfe;
+  --tip-text: #1e40af;
+}
+
+.dark {
+  --bg: #0a0a0a;
+  --fg: #ededed;
+  --primary: #3b82f6;
+  --primary-dark: #60a5fa;
+  --surface: #111827;
+  --border-c: #374151;
+  --muted-c: #9ca3af;
+  --success-c: #4ade80;
+  --success-bg: #052e16;
+  --success-border: #166534;
+  --danger-c: #f87171;
+  --danger-bg: #450a0a;
+  --danger-border: #991b1b;
+  --warning-bg: #451a03;
+  --warning-border: #92400e;
+  --warning-text: #fde68a;
+  --tip-bg: #172554;
+  --tip-border: #1e40af;
+  --tip-text: #93c5fd;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
+  --color-background: var(--bg);
+  --color-foreground: var(--fg);
+  --color-primary: var(--primary);
+  --color-primary-dark: var(--primary-dark);
+  --color-surface: var(--surface);
+  --color-border: var(--border-c);
+  --color-muted: var(--muted-c);
+  --color-success: var(--success-c);
+  --color-success-bg: var(--success-bg);
+  --color-success-border: var(--success-border);
+  --color-danger: var(--danger-c);
+  --color-danger-bg: var(--danger-bg);
+  --color-danger-border: var(--danger-border);
+  --color-warning-bg: var(--warning-bg);
+  --color-warning-border: var(--warning-border);
+  --color-warning-text: var(--warning-text);
+  --color-tip-bg: var(--tip-bg);
+  --color-tip-border: var(--tip-border);
+  --color-tip-text: var(--tip-text);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-background);
+  color: var(--color-foreground);
+}
+
+/* Reading progress bar */
+.reading-progress {
+  background: linear-gradient(
+    90deg,
+    var(--color-primary) var(--progress, 0%),
+    transparent 0
+  );
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-surface);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-muted);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-primary);
+}
+
+/* Selection */
+::selection {
+  background: var(--color-primary);
+  color: white;
 }
